@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Rewards | Verification Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-accent: #0052cc;
+            --bg-light: #f9fafb;
+            --text-main: #111827;
+            --text-muted: #6b7280;
+            --success: #10b981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.5;
+        }
+
+        .status-bar {
+            background: #f3f4f6;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .geo-tag {
+            color: var(--primary-accent);
+            display: block;
+            margin-top: 5px;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .main-wrapper {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .timer {
+            color: #ef4444;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .hero-card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .brand-logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .main-title {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .description {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-box {
+            background: #f0f7ff;
+            border: 1px solid #d0e4ff;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 25px;
+            color: #004085;
+            text-align: left;
+        }
+
+        .inventory-section {
+            margin-bottom: 30px;
+        }
+
+        .inventory-label {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .progress-container {
+            background: #f3f4f6;
+            height: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            background: var(--success);
+            width: 14%;
+            height: 100%;
+        }
+
+        .main-cta {
+            display: block;
+            background: var(--primary-accent);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 18px;
+            transition: background 0.2s ease;
+            animation: bounce 3s infinite;
+        }
+
+        .main-cta:hover {
+            background: #0747a6;
+            animation-play-state: paused;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        .trust-badges {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .info-grid {
+            margin-top: 40px;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 30px;
+        }
+
+        .info-item h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .info-item p {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 11px;
+            color: #9ca3af;
+            margin-top: 50px;
+            padding-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="status-bar">
+        STATUS: APPLICATIONS OPEN — PARTICIPATION GOING DOWN
+        <span class="geo-tag">USA • CANADA • UK • AUSTRALIA ONLY</span>
+    </div>
+
+    <div class="main-wrapper">
+        <header class="header">
+            <div class="timer">TIME REMAINING: <span id="countdown">02:00</span></div>
+        </header>
+
+        <section class="hero-card">
+            <img src="Logo.jpeg" alt="Official Program Logo" class="brand-logo">
+
+            <h1 class="main-title">Secure Your Official Reward</h1>
+            
+            <div class="highlight-box">
+                <strong>How to Claim:</strong> To unlock your reward, you must complete 5-7 simple deals. These do not require any money, only a small amount of your time.
+            </div>
+
+            <p class="description">
+                Once verification is complete, your allocation will be released immediately to your verified email.
+            </p>
+
+            <div class="inventory-section">
+                <div class="inventory-label">DAILY SPOTS REMAINING: 14%</div>
+                <div class="progress-container">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+
+            <a href="https://giftclick.org/aff_c?offer_id=1403&aff_id=75211" class="main-cta">
+                Claim My Reward Now
+            </a>
+
+            <div class="trust-badges">
+                <span>✓ No Cost</span>
+                <span>✓ 2026 Allocation</span>
+                <span>✓ Verified Regions</span>
+            </div>
+        </section>
+
+        <section class="info-grid">
+            <div class="info-item">
+                <h3>Who is eligible?</h3>
+                <p>This program is strictly available to legal residents of the <strong>USA, Canada, UK, and Australia</strong> who are 18 years or older.</p>
+            </div>
+            <div class="info-item">
+                <h3>Is there a cost?</h3>
+                <p>No financial payment is required. Participation is based strictly on completing the required time-based deals.</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>This is a private promotional portal. All trademarks belong to their respective owners.</p>
+            <p>&copy; 2026 Reward Program. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        let duration = 120;
+        const display = document.querySelector('#countdown');
+        const timerInterval = setInterval(() => {
+            let minutes = Math.floor(duration / 60);
+            let seconds = duration % 60;
+            seconds = seconds < 10 ? '0' + seconds : seconds;
+            display.textContent = `0${minutes}:${seconds}`;
+            if (--duration < 0) {
+                clearInterval(timerInterval);
+                display.textContent = "00:00";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
